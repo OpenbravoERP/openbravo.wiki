@@ -1,10 +1,10 @@
-Ob-icon 25.gifIntroduction
+Introduction
 Welcome to the Openbravo Wiki. This site provides supporting documentation for the Openbravo Community, including people installing, configuring, using, developing or localizing Openbravo solutions.
 
 The current version of Openbravo is 3.0PR22Q3.1.
 Featured Resources:
 
-Openbravo Commerce Release Notes
+Openbravo Release Notes
 Openbravo Web POS Configuration Guide
 Openbravo Web POS User Guide
 Openbravo Installation Instructions
